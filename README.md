@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=Hello,%20I'm%20Aarti%20Zinzuvadiya&fontColor=C084FC&fontSize=40&fontAlignY=50"/>
-  <!-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="40" />
-  <img src="https://raw.githubusercontent.com/aarti-soni3/aarti-soni3/main/wave.gif" width="30px" height="30px" /> -->
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="40" />
+  <img src="https://raw.githubusercontent.com/aarti-soni3/aarti-soni3/main/wave.gif" width="30px" height="30px" />
 </p>
 
 <p align="center">
